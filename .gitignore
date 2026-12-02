@@ -1,0 +1,15 @@
+# Archivos compilados y temporales de Java/IDE
+*.class
+*.war
+*.ear
+target/
+build/
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db

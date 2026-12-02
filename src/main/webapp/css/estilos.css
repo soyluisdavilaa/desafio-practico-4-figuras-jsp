@@ -1,0 +1,154 @@
+/* ==========================================================
+   Estilos sencillos para la aplicacion de Figuras Geometricas
+   ========================================================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333333;
+    line-height: 1.6;
+    padding: 30px 15px;
+}
+
+/* Contenedor principal centrado */
+.contenedor {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #1e3a5f;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #666666;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+/* Caja de instrucciones */
+.instrucciones {
+    background-color: #eef4fb;
+    border-left: 4px solid #2b6cb0;
+    padding: 12px 15px;
+    margin-bottom: 25px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.instrucciones ul {
+    margin-left: 20px;
+    margin-top: 6px;
+}
+
+/* Grupos de campos del formulario */
+.campo {
+    margin-bottom: 15px;
+}
+
+.campo label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #1e3a5f;
+}
+
+.campo input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.campo input[type="number"]:focus {
+    outline: none;
+    border-color: #2b6cb0;
+}
+
+/* Botones */
+.botones {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-primario {
+    background-color: #2b6cb0;
+    color: #ffffff;
+}
+
+.btn-primario:hover {
+    background-color: #1e4e8c;
+}
+
+.btn-secundario {
+    background-color: #e2e8f0;
+    color: #333333;
+}
+
+.btn-secundario:hover {
+    background-color: #cbd5e0;
+}
+
+/* Resultados y mensajes */
+.resultado {
+    background-color: #f0fff4;
+    border: 1px solid #9ae6b4;
+    border-left: 5px solid #38a169;
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.resultado h2 {
+    color: #276749;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.resultado p {
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.error {
+    background-color: #fff5f5;
+    border: 1px solid #feb2b2;
+    border-left: 5px solid #e53e3e;
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    color: #9b2c2c;
+}
+
+.error h2 {
+    margin-bottom: 8px;
+    font-size: 20px;
+}
