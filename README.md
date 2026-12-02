@@ -33,5 +33,5 @@ interfaz/
 
 ## Cómo ejecutar
 
-1. Copiar el contenido de `src/main/webapp/` en un proyecto Web de **NetBeans**, **Eclipse** o **IntelliJ IDEA** con **Apache Tomcat** (Tomcat 10+ para Jakarta EE 5, o ajustar `web.xml` si usa Tomcat 9).
+1. Copiar el contenido de `src/main/webapp/` en un proyecto Web de **NetBeans**, **Eclipse** o **IntelliJ IDEA** con **Apache Tomcat**
 2. Iniciar el servidor Tomcat y abrir en el navegador `http://localhost:8080/<nombre-del-proyecto>/`.
